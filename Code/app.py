@@ -116,18 +116,14 @@ def analyze():
             if not os.path.exists(legal_resources['regulations']):
                 return jsonify({
                     "error": (
-                        f"No India - Delhi regulation file was found. "
+                        f"No {jurisdiction} / {contract_type} regulation file was found. "
                         f"Expected file: {legal_resources['regulations']}"
                     )
                 }), 400
 
+            # Risk guidance is optional (as for Italy): run without it if the file is missing.
             if not os.path.exists(legal_resources['risky_clauses']):
-                return jsonify({
-                    "error": (
-                        f"No India - Delhi risky-clause file was found. "
-                        f"Expected file: {legal_resources['risky_clauses']}"
-                    )
-                }), 400
+                legal_resources['risky_clauses'] = ""
 
         else:
             if not os.path.exists(legal_resources['regulations']):

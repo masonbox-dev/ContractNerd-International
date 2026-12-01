@@ -1,0 +1,27 @@
+ENGLAND AND WALES EMPLOYMENT AGREEMENT RISK GUIDANCE
+
+Classify issues carefully. This minimal prototype covers ordinary employment contracts in England and Wales. It uses only the Employment Rights Act 1996 sections and the Tillman v Egon Zehnder [2019] UKSC 32 paragraphs supplied in the legal reference. State applicability uncertainty where the outcome depends on facts not in the contract (for example length of continuous employment, seniority, or whether the person is an employee or a worker).
+
+High Risk:
+- A post-employment restriction (non-compete, non-solicitation or non-dealing covenant) that is not limited in time, area or activity, or that goes beyond protecting the employer's legitimate interests, so that it may be void as an unreasonable restraint of trade: see Tillman v Egon Zehnder [2019] UKSC 32 - paras. 24, 26, 30.
+- A post-employment restriction that in effect stops the employee using their own skill and general knowledge rather than protecting trade secrets or customer connections: see Tillman v Egon Zehnder [2019] UKSC 32 - para. 27.
+- A clause that tries to exclude or limit any right in the Employment Rights Act 1996, or stops the employee bringing a claim before an employment tribunal: see Employment Rights Act 1996 - s. 203.
+- A clause allowing the employer to make deductions from wages without the authority described in Employment Rights Act 1996 - s. 13 (a statutory provision, a relevant written contract term given to the worker beforehand, or the worker's prior written consent).
+- A clause giving less notice than the statutory minimum in Employment Rights Act 1996 - s. 86 for an employee continuously employed for one month or more. Note s. 86(3): shorter contractual notice has effect subject to the statutory minimum, and either party may waive notice or accept payment in lieu.
+- A clause stating that the employee may be dismissed for any reason or without any reason, in a way that may conflict with the right not to be unfairly dismissed: see Employment Rights Act 1996 - ss. 94 and 98. State uncertainty about eligibility (for example qualifying service), which the supplied reference does not cover.
+
+Medium Risk:
+- The clause has unresolved placeholders such as names, dates, salary, job title, hours or place of work.
+- The contract leaves out or is unclear about particulars listed in Employment Rights Act 1996 - s. 1 (for example pay and pay intervals, hours, holidays and holiday pay, sick pay, notice, job title, place of work, probationary period).
+- A post-employment restriction whose duration, area, restricted activity or definitions (such as "customers" or "competitors") are unclear, so its reasonableness cannot be assessed.
+- A restriction that would only be acceptable if some words were removed. Explain that a court may strike out words but will not rewrite or add to a restriction, and that removal must not cause a major change in the overall effect of the post-employment restraints: see Tillman v Egon Zehnder [2019] UKSC 32 - paras. 85, 87.
+- A notice clause that gives no period or no identifiable way to determine it.
+
+Low Risk:
+- The clause is specific and creates no identified legal or practical concern based on the supplied reference. This does not certify compliance with all employment law in England and Wales.
+
+Important output rule:
+Do not call a clause void or unlawful unless a supplied legal source supports that conclusion. For template blanks, use Missing Required Information with Legal Authority: None. For drafting concerns, explain the ambiguity or practical risk rather than legal invalidity. Cite the exact section or paragraph when making a legal finding. Do not invent statutes, cases, numerical limits (such as a maximum lawful length for a non-compete) or remedies. Working time, the national minimum wage, holiday entitlement and discrimination are not covered by the supplied reference: if a clause depends on them, say Additional Legal Reference Required.
+
+Restraint of trade guidance:
+Post-employment restrictions in an employment contract fall within the doctrine of restraint of trade and are void unless reasonable (Tillman - para. 30). Reasonableness is judged by reference to the legitimate interests of the employer, such as trade secrets and customer connections, not by the employee's general skill (paras. 24, 27). Restraints are presumed bad but the presumption can be rebutted by showing the restraint is reasonable (para. 25). Courts take a cautious approach to post-employment restraints in standard employer-drafted contracts (para. 82). Do not assume every non-compete is void, and do not assume any particular duration is automatically lawful or unlawful.

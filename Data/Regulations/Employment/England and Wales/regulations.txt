@@ -1,0 +1,218 @@
+NOTE: Lines beginning with [CITE AS: ...] are editorial citation labels added by ContractNerd. All other legal text is unchanged from the official source.
+
+SOURCE: Employment Rights Act 1996 (c. 18), latest revised version on legislation.gov.uk, downloaded 30 November 2026. Each section's official page: https://www.legislation.gov.uk/ukpga/1996/18/section/<number>
+"..." and ". . . ." mark text that has been repealed, as printed on legislation.gov.uk.
+
+EMPLOYMENT RIGHTS ACT 1996
+
+[CITE AS: Employment Rights Act 1996 - s. 1]
+Section 1 — Statement of initial employment particulars.
+(Source: https://www.legislation.gov.uk/ukpga/1996/18/section/1)
+(1) Where a worker begins employment with an employer, the employer shall give to the worker a written statement of particulars of employment.
+(2) Subject to sections 2(2) to (4)—
+  (a) the particulars required by subsections (3) and (4) must be included in a single document; and
+  (b) the statement must be given not later than the beginning of the employment.
+(3) The statement shall contain particulars of—
+  (a) the names of the employer and worker,
+  (b) the date when the employment began, and
+  (c) in the case of a statement given to an employee, the date on which the employee’s period of continuous employment began (taking into account any employment with a previous employer which counts towards that period).
+(4) The statement shall also contain particulars, as at a specified date not more than seven days before the statement (or the instalment of a statement given under section 2(4) containing them) is given, of—
+  (a) the scale or rate of remuneration or the method of calculating remuneration,
+  (b) the intervals at which remuneration is paid (that is, weekly, monthly or other specified intervals),
+  (c) any terms and conditions relating to hours of work including any terms and conditions relating to—
+    (i) normal working hours,
+    (ii) the days of the week the worker is required to work, and
+    (iii) whether or not such hours or days may be variable, and if they may be how they vary or how that variation is to be determined.
+  (d) any terms and conditions relating to any of the following—
+    (i) entitlement to holidays, including public holidays, and holiday pay (the particulars given being sufficient to enable the worker’s entitlement, including any entitlement to accrued holiday pay on the termination of employment, to be precisely calculated),
+    (ii) incapacity for work due to sickness or injury, including any provision for sick pay, ...
+    (iia) any other paid leave, and
+    (iii) pensions and pension schemes,
+  (da) any other benefits provided by the employer that do not fall within another paragraph of this subsection,
+  (e) the length of notice which the worker is obliged to give and entitled to receive to terminate his contract of employment or other worker’s contract,
+  (f) the title of the job which the worker is employed to do or a brief description of the work for which he is employed,
+  (g) where the employment is not intended to be permanent, the period for which it is expected to continue or, if it is for a fixed term, the date when it is to end,
+  (ga) any probationary period, including any conditions and its duration,
+  (h) either the place of work or, where the worker is required or permitted to work at various places, an indication of that and of the address of the employer,
+  (j) any collective agreements which directly affect the terms and conditions of the employment including, where the employer is not a party, the persons by whom they were made, ...
+  (k) where the worker is required to work outside the United Kingdom for a period of more than one month—
+    (i) the period for which he is to work outside the United Kingdom,
+    (ii) the currency in which remuneration is to be paid while he is working outside the United Kingdom,
+    (iii) any additional remuneration payable to him, and any benefits to be provided to or in respect of him, by reason of his being required to work outside the United Kingdom, and
+    (iv) any terms and conditions relating to his return to the United Kingdom.
+  (l) any training entitlement provided by the employer,
+  (m) any part of that training entitlement which the employer requires the worker to complete, and
+  (n) any other training which the employer requires the worker to complete and which the employer will not bear the cost of.
+(5) Subsection (4)(d)(iii) does not apply to a worker of a body or authority if—
+  (a) the worker’s pension rights depend on the terms of a pension scheme established under any provision contained in or having effect under any Act, and
+  (b) any such provision requires the body or authority to give to a new worker information concerning the worker’s pension rights or the determination of questions affecting those rights.
+(6) In this section “probationary period” means a temporary period specified in the contract of employment or other worker’s contract between a worker and an employer that—
+  (a) commences at the beginning of the employment, and
+  (b) is intended to enable the employer to assess the worker’s suitability for the employment.
+
+[CITE AS: Employment Rights Act 1996 - s. 13]
+Section 13 — Right not to suffer unauthorised deductions.
+(Source: https://www.legislation.gov.uk/ukpga/1996/18/section/13)
+(1) An employer shall not make a deduction from wages of a worker employed by him unless—
+  (a) the deduction is required or authorised to be made by virtue of a statutory provision or a relevant provision of the worker’s contract, or
+  (b) the worker has previously signified in writing his agreement or consent to the making of the deduction.
+(2) In this section “relevant provision”, in relation to a worker’s contract, means a provision of the contract comprised—
+  (a) in one or more written terms of the contract of which the employer has given the worker a copy on an occasion prior to the employer making the deduction in question, or
+  (b) in one or more terms of the contract (whether express or implied and, if express, whether oral or in writing) the existence and effect, or combined effect, of which in relation to the worker the employer has notified to the worker in writing on such an occasion.
+(3) Where the total amount of wages paid on any occasion by an employer to a worker employed by him is less than the total amount of the wages properly payable by him to the worker on that occasion (after deductions), the amount of the deficiency shall be treated for the purposes of this Part as a deduction made by the employer from the worker’s wages on that occasion.
+(4) Subsection (3) does not apply in so far as the deficiency is attributable to an error of any description on the part of the employer affecting the computation by him of the gross amount of the wages properly payable by him to the worker on that occasion.
+(5) For the purposes of this section a relevant provision of a worker’s contract having effect by virtue of a variation of the contract does not operate to authorise the making of a deduction on account of any conduct of the worker, or any other event occurring, before the variation took effect.
+(6) For the purposes of this section an agreement or consent signified by a worker does not operate to authorise the making of a deduction on account of any conduct of the worker, or any other event occurring, before the agreement or consent was signified.
+(7) This section does not affect any other statutory provision by virtue of which a sum payable to a worker by his employer but not constituting “wages” within the meaning of this Part is not to be subject to a deduction at the instance of the employer.
+(8) In relation to deductions from amounts of qualifying tips, gratuities and service charges allocated to workers under Part 2B, subsection (1) applies as if—
+  (a) in paragraph (a), the words “or a relevant provision of the worker’s contract” were omitted, and
+  (b) paragraph (b) were omitted.
+
+[CITE AS: Employment Rights Act 1996 - s. 86]
+Section 86 — Rights of employer and employee to minimum notice.
+(Source: https://www.legislation.gov.uk/ukpga/1996/18/section/86)
+(1) The notice required to be given by an employer to terminate the contract of employment of a person who has been continuously employed for one month or more—
+  (a) is not less than one week’s notice if his period of continuous employment is less than two years,
+  (b) is not less than one week’s notice for each year of continuous employment if his period of continuous employment is two years or more but less than twelve years, and
+  (c) is not less than twelve weeks’ notice if his period of continuous employment is twelve years or more.
+(2) The notice required to be given by an employee who has been continuously employed for one month or more to terminate his contract of employment is not less than one week.
+(3) Any provision for shorter notice in any contract of employment with a person who has been continuously employed for one month or more has effect subject to subsections (1) and (2); but this section does not prevent either party from waiving his right to notice on any occasion or from accepting a payment in lieu of notice.
+(4) Any contract of employment of a person who has been continuously employed for three months or more which is a contract for a term certain of one month or less shall have effect as if it were for an indefinite period; and, accordingly, subsections (1) and (2) apply to the contract.
+(5) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(6) This section does not affect any right of either party to a contract of employment to treat the contract as terminable without notice by reason of the conduct of the other party.
+
+[CITE AS: Employment Rights Act 1996 - s. 94]
+Section 94 — The right.
+(Source: https://www.legislation.gov.uk/ukpga/1996/18/section/94)
+(1) An employee has the right not to be unfairly dismissed by his employer.
+(2) Subsection (1) has effect subject to the following provisions of this Part (in particular sections 108 to 110) and to the provisions of the Trade Union and Labour Relations (Consolidation) Act 1992 (in particular sections 237 to 239).
+
+[CITE AS: Employment Rights Act 1996 - s. 98]
+Section 98 — General.
+(Source: https://www.legislation.gov.uk/ukpga/1996/18/section/98)
+(1) In determining for the purposes of this Part whether the dismissal of an employee is fair or unfair, it is for the employer to show—
+  (a) the reason (or, if more than one, the principal reason) for the dismissal, and
+  (b) that it is either a reason falling within subsection (2) or some other substantial reason of a kind such as to justify the dismissal of an employee holding the position which the employee held.
+(2) A reason falls within this subsection if it—
+  (a) relates to the capability or qualifications of the employee for performing work of the kind which he was employed by the employer to do,
+  (b) relates to the conduct of the employee,
+  (ba) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (c) is that the employee was redundant, or
+  (d) is that the employee could not continue to work in the position which he held without contravention (either on his part or on that of his employer) of a duty or restriction imposed by or under an enactment.
+(2A) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(3) In subsection (2)(a)—
+  (a) “capability”, in relation to an employee, means his capability assessed by reference to skill, aptitude, health or any other physical or mental quality, and
+  (b) “qualifications”, in relation to an employee, means any degree, diploma or other academic, technical or professional qualification relevant to the position which he held.
+(3A) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(4) Where the employer has fulfilled the requirements of subsection (1), the determination of the question whether the dismissal is fair or unfair (having regard to the reason shown by the employer)—
+  (a) depends on whether in the circumstances (including the size and administrative resources of the employer’s undertaking) the employer acted reasonably or unreasonably in treating it as a sufficient reason for dismissing the employee, and
+  (b) shall be determined in accordance with equity and the substantial merits of the case.
+(5) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+(6) Subsection (4)is subject to—
+  (a) sections 98A to 107 of this Act, and
+  (b) sections 152, 153 , 238 and 238A of the Trade Union and Labour Relations (Consolidation) Act 1992 (dismissal on ground of trade union membership or activities or in connection with industrial action).
+
+[CITE AS: Employment Rights Act 1996 - s. 203]
+Section 203 — Restrictions on contracting out.
+(Source: https://www.legislation.gov.uk/ukpga/1996/18/section/203)
+(1) Any provision in an agreement (whether a contract of employment or not) is void in so far as it purports—
+  (a) to exclude or limit the operation of any provision of this Act, or
+  (b) to preclude a person from bringing any proceedings under this Act before an employment tribunal.
+(2) Subsection (1)—
+  (a) does not apply to any provision in a collective agreement excluding rights under section 28 if an order under section 35 is for the time being in force in respect of it,
+  (b) does not apply to any provision in a dismissal procedures agreement excluding the right under section 94 if that provision is not to have effect unless an order under section 110 is for the time being in force in respect of it,
+  (c) does not apply to any provision in an agreement if an order under section 157 is for the time being in force in respect of it,
+  (d) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+  (e) does not apply to any agreement to refrain from instituting or continuing proceedings where a conciliation officer has taken action under any of sections 18A to 18C of the Employment Tribunals Act 1996, and
+  (f) does not apply to any agreement to refrain from instituting or continuing . . . any proceedings within
+the following provisions of section 18(1) of the Employment Tribunals Act 1996 (cases where conciliation available)—
+paragraph (b) (proceedings under this Act),
+paragraph (l) (proceedings arising out of the Part-time Workers (Prevention of Less Favourable Treatment) Regulations 2000), if the conditions regulating settlement agreements under this Act are satisfied in relation to the agreement
+paragraph (m) (proceedings arising out of the Fixed-term Employees (Prevention of Less Favourable Treatment) Regulations 2002),
+...
+(3) For the purposes of subsection (2)(f) the conditions regulating settlement agreements under this Act are that—
+  (a) the agreement must be in writing,
+  (b) the agreement must relate to the particular proceedings,
+  (c) the employee or worker must have received advice from a relevant independent adviser as to the terms and effect of the proposed agreement and, in particular, its effect on his ability to pursue his rights before an employment tribunal,
+  (d) there must be in force, when the adviser gives the advice, a contract of insurance, or an indemnity provided for members of a profession or professional body, covering the risk of a claim by the employee or worker in respect of loss arising in consequence of the advice,
+  (e) the agreement must identify the adviser, and
+  (f) the agreement must state that the conditions regulating settlement agreements under this Act are satisfied.
+(3A) A person is a relevant independent adviser for the purposes of subsection (3)(c)—
+  (a) if he is a qualified lawyer,
+  (b) if he is an officer, official, employee or member of an independent trade union who has been certified in writing by the trade union as competent to give advice and as authorised to do so on behalf of the trade union,
+  (c) if he works at an advice centre (whether as an employee or a volunteer) and has been certified in writing by the centre as competent to give advice and as authorised to do so on behalf of the centre, or
+  (d) if he is a person of a description specified in an order made by the Secretary of State.
+(3B) But a person is not a relevant independent adviser for the purposes of subsection (3)(c) in relation to the employee or worker—
+  (a) if he is, is employed by or is acting in the matter for the employer or an associated employer,
+  (b) in the case of a person within subsection (3A)(b) or (c), if the trade union or advice centre is the employer or an associated employer,
+  (c) in the case of a person within subsection (3A)(c), if the employee or worker makes a payment for the advice received from him, or
+  (d) in the case of a person of a description specified in an order under subsection (3A)(d), if any condition specified in the order in relation to the giving of advice by persons of that description is not satisfied.
+(4) In subsection (3A)(a) “ qualified lawyer ” means—
+  (a) as respects England and Wales, a person who, for the purposes of the Legal Services Act 2007, is an authorised person in relation to an activity which constitutes the exercise of a right of audience or the conduct of litigation (within the meaning of that Act), and
+  (b) as respects Scotland, an advocate (whether in practice as such or employed to give legal advice), or a solicitor who holds a practising certificate.
+(5) An agreement under which the parties agree to submit a dispute to arbitration—
+  (a) shall be regarded for the purposes of subsection (2)(e) and (f) as being an agreement to refrain from instituting or continuing proceedings if—
+    (i) the dispute is covered by a scheme having effect by virtue of an order under section 212A of the Trade Union and Labour Relations (Consolidation) Act 1992, and
+    (ii) the agreement is to submit it to arbitration in accordance with the scheme, but
+  (b) shall be regarded as neither being nor including such an agreement in any other case.
+
+TILLMAN v EGON ZEHNDER LTD [2019] UKSC 32 (Supreme Court, judgment of 3 July 2019, Lord Wilson, with whom Lady Hale, Lord Kerr, Lord Briggs and Lady Arden agree)
+SOURCE: https://caselaw.nationalarchives.gov.uk/uksc/2019/32 (Find Case Law, The National Archives). Paragraphs on the doctrine of restraint of trade (24-27, 30, 82) and on severance (84-87), copied word for word; other paragraphs not included.
+
+[CITE AS: Tillman v Egon Zehnder [2019] UKSC 32 - para. 24]
+24.
+But in the 17th century the absolute nature of the right of the ex-employee or vendor of a business to work or trade elsewhere irrespective of his covenant began to be tempered. For paradoxically the doctrine against restraint of trade was positively inhibiting trade. In Nordenfelt v The Maxim Nordenfelt Guns and Ammunition Co Ltd[1894] AC 535, 564, Lord Macnaghten explained:
+
+“… it was found that a rule so rigid and far-reaching must seriously interfere with transactions of every-day occurrence. Traders could hardly venture to let their shops out of their own hands; the purchaser of a business was at the mercy of the seller; every apprentice was a possible rival. So the rule was relaxed.”
+
+The law came to recognise that the employer or the purchaser of a business had legitimate interests which might justify his placing limited restrictions on his employee or vendor.
+
+[CITE AS: Tillman v Egon Zehnder [2019] UKSC 32 - para. 25]
+25.
+In 1711 Chief Justice Parker, later Lord Macclesfield, gave the seminal judgment of the Court of Queen’s Bench in Mitchel v Reynolds. The immaculate report of it is at (1711) 1 P Wms 181 and any study of the contribution made by law reporters to the development of our law would do well to include it. The defendant had assigned to a purchaser the lease of a bakery in Holborn for five years and had entered into a bond with him not to trade as a baker elsewhere in Holborn for that period. Lord Macclesfield held
+
+(a) at p 192 that all restraints of trade were presumed to be bad but that the presumption was rebuttable;
+
+(b) at p 193 that Judge Hull’s vehemence towards them had been excusable but not his manner of expressing it;
+
+(c) at p 191 that a restraint of trade throughout England would always be bad (“for what does it signify to a tradesman in London what another does at Newcastle?”); but
+
+(d) at p 197 that this baker’s bond, limited to Holborn and to the five years of the assignment, was reasonable and should be enforced.
+
+Thus was the concept of reasonableness authoritatively grafted on to the doctrine by way of modification of it.
+
+[CITE AS: Tillman v Egon Zehnder [2019] UKSC 32 - para. 26]
+26.
+Based as it is on public policy, the doctrine has regularly had to adjust to social change. The need for adjustment is well exemplified by the decision of the appellate committee of the House of Lords in the Nordenfelt case cited in para 24 above. The appellant, who had been a manufacturer of guns and ammunition, had covenanted with the respondent, which had taken over his business, not to engage in manufacture of them anywhere in the world for 25 years. The committee held that, notwithstanding its width, the covenant was reasonable and so enforceable against him. Lord Herschell, the Lord Chancellor, explained at p 547 that changed conditions of commerce and of the means of communication meant that Lord Macclesfield’s reference to the irrelevance to a London trader of similar trade in Newcastle was out of date; and that what would once have been “merely a burden on the covenantor may now be essential if there is to be reasonable protection to the covenantee”. Lord Watson observed at p 555 that there had been a protracted struggle between the principle of freedom of contract and the doctrine and that the latter had had the worse of the encounter, particularly in courts of equity. Lord Macnaghten held at p 565 that there was a general rule that restraints of trade were void but that there was an exception to the rule where the restriction was reasonable by reference to the interests of both parties and of the public. You cannot, so he observed at p 572 in relation to a vendor’s covenant, sell the cow and sup the milk.
+
+[CITE AS: Tillman v Egon Zehnder [2019] UKSC 32 - para. 27]
+27.
+In Herbert Morris Ltd v Saxelby[1916] 1 AC 688 the members of the appellate committee all stressed that different considerations applied to restraints on a vendor of a business from those which applied to restraints on an ex-employee; that, as Lord Atkinson said at p 701, the purchaser of a business had paid for its goodwill, including for the vendor’s covenant which protected and enhanced it; that, as Lord Shaw of Dunfermline said at p 714, an employer was entitled to reasonable protection against dissemination of his trade secrets or solicitation of his customers, in other words against misuse of his property, but not directly against the employee’s use of his skill and his manual or mental ability, which were the employee’s own property; and that, as Lord Shaw added at p 716, a delicate balance was always required between freedom of trade and freedom of contract.
+
+[CITE AS: Tillman v Egon Zehnder [2019] UKSC 32 - para. 30]
+30.
+In my view the resolution of Issue (A) does not require any closer study of the boundaries of the doctrine. For the contract in the present case is of the classic type between employer and employee and, as is agreed, it does provide for a restraint of trade which falls within the doctrine and which is therefore void unless reasonable. The only question under Issue (A) is whether an assumed prohibition against holding shares forms part of the restraint. In this regard assistance is to be derived from the decision of the Court of Appeal in Proactive Sports Management Ltd v Rooney [2011] EWCA Civ 1444, [2012] IRLR 241. Wayne Rooney set up a company to which he assigned his image rights, in other words his rights to exploit his image by, for example, his indorsement of sports products and by other forms of promotion and sponsorship. His company contracted with the claimant to act as its agent in negotiating contracts for the exploitation of his image. His company breached the contract and, when sued by the claimant, it contended that the contract fell within the doctrine. The claimant disputed that it did so but accepted the trial judge’s conclusion that, if it did so, its terms were in unreasonable restraint of trade and unenforceable, albeit that it was entitled to a restitutionary remedy. At para 67 my lady, then Arden LJ, recorded the claimant’s submission that Wayne Rooney’s “trade” was as a footballer and that exploitation of his image rights formed no part of it. She held however at paras 92 and 93 that, although his business of exploiting his image rights was ancillary to, and indeed dependent on, his primary occupation of playing football, it fell within the doctrine. The other members of the court agreed. Gross LJ added at para 153 that Wayne Rooney’s activities on-field and, in exploiting his image rights, off-field were both part of a single trade; and at para 155 that the court should adopt a “broad, practical, rule of reason approach” to determining the applicability of the doctrine. It is an approach which this court should also adopt.
+
+[CITE AS: Tillman v Egon Zehnder [2019] UKSC 32 - para. 82]
+82.
+High-ranking employees can do particular damage to the legitimate interests of their employers following termination of their employment; and it may be that, when they enter into their post-employment covenants, they are able to negotiate with their employers on nearly an equal footing. As Denning LJ said in M & S Drapers v Reynolds [1957] 1 WLR 9, 19, “A managing director can look after himself”; and so, arguably, could Ms Tillman. But then he added: “A traveller is not so well placed to do so. The law must protect him”. It is clearly common practice for an employer to present a prospective employee with a substantial written contract, many terms of which, including those imposing post-employment restraints, are derived from books of precedent. It is as valid in 2019 as it was in 1913 to infer that most prospective employees will not be able, even if minded, to decline to accept such terms, still less, following the end of their employment, to defend a claim that they are in breach of them. The courts must continue to adopt a cautious approach to the severance of post-employment restraints. 83. Nevertheless both of the requirements which were shoe-horned into the law by the Attwood case were, as we have seen, to prove both instantly controversial and ultimately unsatisfactory. An inquiry whether the covenant proposed to be severed was indeed one covenant or whether in effect it was more than one covenant proved to be of elusive application, largely dependent on the eye of the beholder. Why was the list of prohibited trades in the Attwood case one covenant but the list of prohibited areas in each of the Putsman and Scorer cases in effect more than one covenant? And, being a question noted in para 78(e) above, why should an unreasonable restraint of insignificant proportions fail to qualify for severance just because of its place in a single covenant? The second requirement - of triviality or technicality - reflected an attempt to sideline application of the entire severance principle to post-employment restraints. It is far from clear that, even in 1913 and 1920, public policy demanded it; and in 1972 in the T Lucas case, it was rightly criticised in the strongest possible terms, following which it fell away.
+
+[CITE AS: Tillman v Egon Zehnder [2019] UKSC 32 - para. 84]
+84.
+It therefore becomes appropriate to analyse the effect of each of the three criteria indorsed in the Beckett case.
+
+[CITE AS: Tillman v Egon Zehnder [2019] UKSC 32 - para. 85]
+85.
+The first is that “the unenforceable provision is capable of being removed without the necessity of adding to or modifying the wording of what remains”. This is the so-called “blue pencil” test. Unfortunately it can work capriciously and, if the aspiration of our judgments today had been to discern in the common law a principle which can always be applied so as to produce a sensible outcome, we would have laboured in vain. In his judgment in the Divisional Court in the Attwood case, cited in para 61 above, Bailhache J said at p 155:
+
+“… the courts will sever in a proper case where the severance can be performed by a blue pencil but not otherwise. To give an illustration, a covenant ‘not to carry on business in Birmingham or within 100 miles’ may be severed so as to reduce the area to Birmingham, but a covenant ‘not to carry on business within 100 miles of Birmingham’ will not be severed so as to read ‘will not carry on business in Birmingham’. The distinction seems artificial, but is I think settled.”
+
+The distinction is indeed settled. It is inherent in the word “severance” itself, which means cutting things up and does not extend to adding things in. The “blue pencil” criterion is a significant brake on application of the principle; and, although it can work arbitrarily, it is in my view an appropriate brake on the ability of employers to secure severance of an unreasonable restraint customarily devised by themselves. Were it ever to be thought appropriate to confer on the court a power to rewrite a restraint so as to make it reasonable, it would surely have to be achieved by legislation along the lines of that in New Zealand which has been noticed in para 79 above.
+
+[CITE AS: Tillman v Egon Zehnder [2019] UKSC 32 - para. 86]
+86.
+The second criterion is that “the remaining terms continue to be supported by adequate consideration”. It goes without saying that an employer who sues on a covenant made otherwise than under seal must show that he provided consideration for it. But why is it said to be a prerequisite of his ability to sever? The answer is surely to be found in the unusual circumstances of the Sadler and Marshall cases, which generated the criteria adopted in the Beckett case. In those two cases it was the claimant employee who secured severance of unreasonable obligations cast by the contract upon himself. In that situation the court needed to satisfy itself (and in each case it did so) that, were his unreasonable obligation to be removed, there would nevertheless remain consideration passing from him under the contract such as would support the obligation which he was seeking to enforce. In the usual post-employment situation, however, the need to do so does not arise. A claimant employer who asks the court to sever and remove part of a covenant made by the defendant employee is in no way proposing to diminish the consideration passing from himself under the contract such as is necessary to support the obligation which he seeks to enforce. In the usual situation the second requirement can be ignored.
+
+[CITE AS: Tillman v Egon Zehnder [2019] UKSC 32 - para. 87]
+87.
+The third criterion is that “the removal of the unenforceable provision does not so change the character of the contract that it becomes ‘not the sort of contract that the parties entered into at all’”. This is the crucial criterion and I find it impossible to equate it with the Attwood requirement, as suggested by the Court of Appeal. In my view this third criterion was rightly imported into the general jurisprudence by the Beckett case and has rightly been applied by our courts ever since then, otherwise than in the decision under appeal. But I suggest, with respect, that the criterion would better be expressed as being whether removal of the provision would not generate any major change in the overall effect of all the post-employment restraints in the contract. It is for the employer to establish that its removal would not do so. The focus is on the legal effect of the restraints, which will remain constant, not on their perhaps changing significance for the parties and in particular for the employee.
